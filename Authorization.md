@@ -38,6 +38,4 @@ Errors:
 
 | name  | description | error const |
 | ------------ | ------------ |------------|
-| Email is used  |  There is an account with this email | ERROR_AUTH_EMAIL_IS_USED |
-| Password is not secure  | The password must consist of letters lower and upper case and numbers with minimum length $PASSWORD_MIN_LENGTH | ERROR_AUTH_PASSWORD_IS_NOT_SECURE |
-
+| | | | |
