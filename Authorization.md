@@ -9,8 +9,8 @@
 | ------------ | ------------ | ------------ | ------------ | ------------ |
 | Sign in  | public  | /signIn | POST | none |
 | Sign up  | public | /signUp | POST | none |
-| Log out  | authorized  | /logOut | POST | Authorization: Bearer &lt;acsess token> |
-| Log out from all diveces | authorized | /logOutAll | POST | Authorization: Bearer &lt;acsess token> |
+| Log out  | authorized  | /logOut | POST | Authorization: Bearer &lt;accesstoken> |
+| Log out from all diveces | authorized | /logOutAll | POST | Authorization: Bearer &lt;accesstoken> |
 | Forgot password  | public  | /forgot | POST | none |
 
 ### JSON Schema
