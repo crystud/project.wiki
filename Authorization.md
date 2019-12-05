@@ -5,13 +5,13 @@
 | Public  |  For everyone | */auth* |
 
 ### Routes
-| name | type | route | headers |
-| ------------ | ------------ | ------------ | ------------ |
-| Sign in  | public  | /signIn | none |
-| Sign up  | public | /signUp | none |
-| Log out  | authorized  | /logOut  | Authorization: Bearer &lt;acsess token> |
-| Log out from all diveces | authorized  | /logOutAll | Authorization: Bearer &lt;acsess token> |
-| Forgot password  | public  | /forgot | none |
+| name | access| route | type | headers |
+| ------------ | ------------ | ------------ | ------------ | ------------ |
+| Sign in  | public  | /signIn | POST | none |
+| Sign up  | public | /signUp | POST | none |
+| Log out  | authorized  | /logOut | POST | Authorization: Bearer &lt;acsess token> |
+| Log out from all diveces | authorized | /logOutAll | POST | Authorization: Bearer &lt;acsess token> |
+| Forgot password  | public  | /forgot | POST | none |
 
 ### JSON Schema
 
