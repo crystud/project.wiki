@@ -9,7 +9,7 @@
 | ------------ | ------------ | ------------ | ------------ | ------------ |
 | Sign in  | public  | /signIn | POST | none |
 | Sign up  | public | /signUp | POST | none |
-| Log out  | authorized  | /logOut | POST | Authorization: Bearer &lt;accesstoken> |
+| Log out  | authorized  | /logOut | POST | Authorization: Bearer &lt;access token> |
 | Log out from all devices | authorized | /logOutAll | POST | Authorization: Bearer &lt;accesstoken> |
 | Forgot password  | public  | /forgot | POST | none |
 
