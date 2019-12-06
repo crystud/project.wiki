@@ -36,3 +36,28 @@ Errors:
 | name  | description | error const |
 | ------------ | ------------ |------------|
 | | | | |
+
+
+#### Sign up
+```json
+#Request
+{
+	"email": "String",
+	"password": "String",
+	"address": "String",
+	"name": "String"
+}
+```
+```json
+#Response
+{
+	"access": "String",
+	"refresh": "String"
+}
+```
+Errors:
+
+| name  | description | error const |
+| ------------ | ------------ |------------|
+| | | | |
+
