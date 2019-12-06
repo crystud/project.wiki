@@ -21,11 +21,7 @@
 #Request
 {
 	"email": "String",
-	"password": "String",
-	
-	"optionals": {
-		"rememberMe": "bool"
-	}
+	"password": "String"
 }
 ```
 ```json
