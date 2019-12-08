@@ -1,8 +1,8 @@
 **There are such roles in the system:**
-* Admin
-* User
-* Student
-* Teacher
+* Admin ['admin']
+* User ['user']
+* Student ['student']
+* Teacher ['teacher']
 
 For check, user roles use verifyUser[&lt;role&gt;...] middleware.
 
