@@ -8,7 +8,7 @@ For check, user roles use verifyUser[&lt;role&gt;...] middleware.
 
 You can add this middleware to a single route: 
 ```javascript
-router.post('/create', verifyUser([ 'teacher', 'admin' ]), checkSchema({}, (req, res) => {})
+router.post('/create', verifyUser, checkRoles([ 'teacher', 'admin' ]), checkSchema({}, (req, res) => {})
 ```
 or all routes of module:
 
@@ -17,7 +17,8 @@ import verifyUser from '../../middlewares/verifyUser'
 
 const router = Router()
 
-router.use(verifyUser['admin'])
+router.use(verifyUser)
+router.use(checkRoles['admin'])
 ...
 export default router
 ```
