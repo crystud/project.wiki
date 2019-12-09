@@ -14,11 +14,12 @@ or all routes of module:
 
 ```javascript
 import verifyUser from '../../middlewares/verifyUser'
+import checkRoles from '../../middlewares/checkRoles'
 
 const router = Router()
 
 router.use(verifyUser)
-router.use(checkRoles['admin'])
+router.use(checkRoles(['admin']))
 ...
 export default router
 ```
