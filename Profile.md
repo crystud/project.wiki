@@ -16,9 +16,7 @@
 #### User information
 ```json
 #Request
-{
-	"userId": "Number"
-}
+{}
 ```
 ```json
 #Response
