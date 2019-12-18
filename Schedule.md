@@ -1,4 +1,4 @@
-#  **Profile**
+#  **Schedule**
 
 |  type | access | route prefix |
 | ------------ | ------------ | ------------ |
@@ -27,7 +27,7 @@
 ```json
 #Response
 {
-	"created": "Boolean",
+  "created": "Boolean",
   "schedule": "Object",
 }
 ```
