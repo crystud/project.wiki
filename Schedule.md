@@ -28,7 +28,7 @@
 #Response
 {
   "created": "Boolean",
-  "schedule": "Object",
+  "schedule": "Object"
 }
 ```
 Errors:
@@ -43,14 +43,14 @@ Errors:
 #Request
 {
   "day": "Number",
-  "groupID": "Number",
+  "groupID": "Number"
 }
 ```
 ```json
 #Response
 {
   "fetched": "Boolean",
-  "schedule": "Array",
+  "schedule": "Array"
 }
 ```
 Errors:
@@ -71,7 +71,7 @@ Errors:
 #Response
 {
   "fetched": "Boolean",
-  "days": "Array",
+  "days": "Array"
 }
 ```
 Errors:
