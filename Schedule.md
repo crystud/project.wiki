@@ -42,14 +42,14 @@ Errors:
 ```json
 #Request
 {
-	"day": "Number",
+  "day": "Number",
   "groupID": "Number",
 }
 ```
 ```json
 #Response
 {
-	"fetched": "Boolean",
+  "fetched": "Boolean",
   "schedule": "Array",
 }
 ```
@@ -70,7 +70,7 @@ Errors:
 ```json
 #Response
 {
-	"fetched": "Boolean",
+  "fetched": "Boolean",
   "days": "Array",
 }
 ```
