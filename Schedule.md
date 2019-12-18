@@ -1,5 +1,3 @@
-#  **Schedule**
-
 |  type | access | route prefix |
 | ------------ | ------------ | ------------ |
 | Private  |  For authorized users | */schedule* |
