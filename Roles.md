@@ -4,7 +4,7 @@
 * Student ['student']
 * Teacher ['teacher']
 
-For check, user roles use verifyUser[&lt;role&gt;...] middleware.
+For check, user roles use checkRoles(['&lt;role&gt;'...]) middleware.
 
 You can add this middleware to a single route: 
 ```javascript
