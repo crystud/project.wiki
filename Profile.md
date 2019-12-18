@@ -35,16 +35,16 @@ Errors:
 ```json
 #Request
 {
-	"address": String,
-	"name": String,
+	"address": "String",
+	"name": "String",
 }
 ```
 ```json
 #Response
 {
 	"id": Number,
-        "name": String,
-        "address": String.
+        "name": "String",
+        "address": "String".
 }
 ```
 Errors:
@@ -58,14 +58,14 @@ Errors:
 ```json
 #Request
 {
-	"oldPassword": String,
-	"newPassword": String,
+	"oldPassword": "String",
+	"newPassword": "String",
 }
 ```
 ```json
 #Response
 {
-	"passwordWasChanged": Boolean,
+	"passwordWasChanged": "Boolean",
 }
 ```
 Errors:
