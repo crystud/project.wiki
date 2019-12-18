@@ -42,9 +42,9 @@ Errors:
 ```json
 #Response
 {
-	"id": Number,
+	"id": "Number",
         "name": "String",
-        "address": "String".
+        "address": "String",
 }
 ```
 Errors:
